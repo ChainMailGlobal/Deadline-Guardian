@@ -1,0 +1,77 @@
+{
+  "notice_id": "20",
+  "file": "20-nomnc-japanese-note.txt",
+  "mode": "live",
+  "beneficiary": "Yuki Tanaka",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-12-06",
+    "notice_date_verbatim": "December 6, 2026",
+    "facility_name": "PALMS REHABILITATION CENTER",
+    "facility_phone": "(808) 555-0117",
+    "patient_name": "Yuki Tanaka",
+    "last_covered_day": "2026-12-10",
+    "last_covered_day_verbatim": "December 10, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "2026-12-09",
+    "appeal_deadline_printed_verbatim": "12月9日",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-09",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-09T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [
+    {
+      "specialist": "Dates specialist",
+      "field": "appeal_deadline_printed",
+      "from": "not in the document",
+      "to": "2026-12-09"
+    },
+    {
+      "specialist": "Dates specialist",
+      "field": "appeal_deadline_printed_verbatim",
+      "from": "not in the document",
+      "to": "12月9日"
+    }
+  ],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "No codes are printed in the document."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document aligns with the Core record's Original Medicare (Parts A and B) enrollment and offers the correct appeal path for a NOMNC — expedited review by the QIO, Island Quality Review Org at (808) 555-0199."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is mentioned in the document."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Yuki Tanaka, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Yuki Tanaka enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

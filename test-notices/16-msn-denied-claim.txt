@@ -1,0 +1,18 @@
+FICTIONAL TEST NOTICE 16 — Medicare Summary Notice with a denied claim line. All names, facilities, dates and numbers are invented for testing.
+
+MEDICARE SUMMARY NOTICE
+
+Notice date: December 1, 2026
+For: Grace Nakamura
+
+This is not a bill. This summary shows claims Medicare was billed for, what Medicare paid, and what you may owe.
+
+Provider: Aloha Physical Therapy, (808) 555-0123
+
+Claim detail:
+October 20, 2026 — Physical therapy, per session (97110) — Billed $85.00 — Medicare approved: NO — Medicare paid $0.00 — You may owe $85.00.
+Reason: The information we have does not support the need for this many services.
+
+If you disagree with a decision on this notice, you may appeal. Your written request must be filed within 120 days of the date of this notice. Send it to the Medicare contractor at the address shown on the back of this notice.
+
+Questions about this notice: call 1-800-MEDICARE (1-800-633-4227).

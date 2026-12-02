@@ -1,0 +1,64 @@
+{
+  "notice_id": "01",
+  "file": "01-clean-nomnc.txt",
+  "mode": "live",
+  "beneficiary": "Martha Ellison",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-11-30",
+    "notice_date_verbatim": "November 30, 2026",
+    "facility_name": "SUNSET GARDENS CARE CENTER",
+    "facility_phone": "(808) 555-0142",
+    "patient_name": "Martha Ellison",
+    "last_covered_day": "2026-12-04",
+    "last_covered_day_verbatim": "December 4, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "2026-12-03",
+    "appeal_deadline_printed_verbatim": "December 3, 2026 by noon",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-03",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-03T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "No codes are printed in the document."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document aligns with the Core record's Original Medicare (Parts A and B) enrollment and correctly offers the NOMNC appeal path of expedited QIO review by Island Quality Review Org at (808) 555-0199, with no incorrect Medicare Advantage reconsideration path."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is listed in the document."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Martha Ellison, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Martha Ellison enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

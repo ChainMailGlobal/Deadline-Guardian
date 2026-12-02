@@ -1,0 +1,64 @@
+{
+  "notice_id": "11",
+  "file": "11-nomnc-short-stay-urgent.txt",
+  "mode": "live",
+  "beneficiary": "Joseph Almeida",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-12-06",
+    "notice_date_verbatim": "December 6, 2026",
+    "facility_name": "SUNSET GARDENS CARE CENTER",
+    "facility_phone": "(808) 555-0142",
+    "patient_name": "Joseph Almeida",
+    "last_covered_day": "2026-12-08",
+    "last_covered_day_verbatim": "December 8, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "2026-12-07",
+    "appeal_deadline_printed_verbatim": "December 7, 2026 at 12:00pm",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-07",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-07T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "The finding is that no codes are printed in the document."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document offers an expedited review from the Quality Improvement Organization, Island Quality Review Org, which is the correct appeal path for a NOMNC under Original Medicare. This matches the core record's Original Medicare enrollment and does not offer a Medicare Advantage plan reconsideration."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI, but the document does not mention Hawaii SHIP or its phone number."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Joseph Almeida, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Joseph Almeida enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

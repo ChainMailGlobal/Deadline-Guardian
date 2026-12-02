@@ -1,0 +1,9 @@
+# Product feedback — Muse Ember (draft for the submission form)
+
+I built Deadline Guardian on Ember because the arithmetic made the design possible. My full verification pipeline — one read, seven specialist checks, a word-for-word field check in code, and explanations in four languages — ran 288 live calls over 24 real-shaped Medicare notices for $0.27. At any other price point I would have cut the second read. At Ember's price, verification is the product: a second pass that corrects the first is not a luxury, it's the whole architecture. Twelve calls per document, and my total spend for the entire hackathon is about $0.39 of the $10 budget.
+
+What surprised me: the checker earns its keep. My verifier recovered an issuer name and a last covered day the first read missed entirely, and a state checker caught a transposed review-organization phone number by comparing the letter against the family's own record. The failures were instructive too. Ember's reasoning tokens count against the output cap — my first live run failed silently until I raised max_tokens from 1024 to 8192. And one facility phone number that a single generalist check caught on one run, my specialist panel missed on another. Verification is probabilistic; that's why the deadline itself is computed in code, never by the model.
+
+What I want next from the platform: sub-cent usage reporting. My usage page rounds spend to whole cents, so it displays $0.00 for a project whose entire judging premise is a $10 budget — I had to prove my spend from my own token trace. Per-request breakdowns in the dashboard, including reasoning tokens, would close that gap. And a clearer warning at key creation that the value is shown once: I lost my first key to that lesson and had to mint another.
+
+Small model, small budget, no excuses. That's the right constraint to hand builders.

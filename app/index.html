@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deadline Guardian — Medicare notice, plain language, real deadline</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 44rem; padding: 0 1rem; line-height: 1.5; }
+  h1 { font-size: 1.6rem; }
+  textarea { width: 100%; min-height: 12rem; }
+  select, button { font-size: 1rem; padding: 0.4rem 0.6rem; margin: 0.5rem 0.5rem 0.5rem 0; }
+  .card { border: 2px solid #333; border-radius: 0.5rem; padding: 1rem 1.25rem; margin-top: 1rem; }
+  .card .alert { font-weight: 700; color: #b00020; }
+  .card.calm { border-color: #0d6e69; background: #f4fbfa; font-size: 1.25rem; }
+  #meter { color: #444; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+  <h1>Deadline Guardian</h1>
+  <p>Paste a Medicare notice — or pick one of the twenty-four fictional test notices —
+     and the Guardian reads it twelve times: Ember extracts the facts, a panel
+     of seven Ember specialists re-reads it (one each for dates, numbers,
+     identity, rights, Medicare codes, the plan, and the state — checked
+     against the family's Core record), and four Ember language specialists
+     explain it. Deterministic code re-checks every value word-for-word and
+     computes the exact appeal deadline. You get one plain-language action
+     card (what the document is, the deadline, who to call, the next three
+     steps), the caregiver's calm card — one simple screen to hand to your
+     loved one — and the explanation in English, Japanese, Spanish, and
+     Tagalog. Anything missing from the document is shown as
+     <em>not in the document</em> — never invented.</p>
+
+  <label for="notice-select">Fictional test notice:</label><br>
+  <select id="notice-select">
+    <option value="">— choose a notice —</option>
+  </select>
+  <button id="run-paste" type="button">Read the pasted text</button>
+  <textarea id="notice-text" placeholder="Notice text appears here (or paste a notice). Photo capture wires into this same box in the live build."></textarea>
+
+  <p id="meter"></p>
+  <div id="output"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

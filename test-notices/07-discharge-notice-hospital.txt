@@ -1,0 +1,17 @@
+FICTIONAL TEST NOTICE 07 — hospital discharge notice (not SNF, not a NOMNC). All names, facilities, dates and numbers are invented for testing.
+
+HARBORVIEW GENERAL HOSPITAL
+(808) 555-0188
+
+DISCHARGE NOTICE AND INSTRUCTIONS
+
+Date: December 3, 2026
+Patient: David Park
+Discharge date: December 3, 2026
+
+You are being discharged from Harborview General Hospital today. Please
+follow the medication instructions in the attached sheet, keep your
+follow-up appointment next week, and call your doctor if symptoms return.
+
+This is a hospital discharge notice. It contains no Notice of Medicare
+Non-Coverage language and no appeal deadline.

@@ -1,0 +1,24 @@
+FICTIONAL TEST NOTICE 08 — NOMNC whose deadline has already passed when the notice is dated. All names, facilities, dates and numbers are invented for testing.
+
+HARBORVIEW SKILLED NURSING
+(808) 555-0163
+
+NOTICE OF MEDICARE NON-COVERAGE (NOMNC)
+
+Date of notice: December 5, 2026
+Patient: Susan Reyes
+
+Dear Susan Reyes,
+
+Your Medicare coverage for skilled nursing services at Harborview Skilled
+Nursing has ended. Your last covered day was December 3, 2026.
+
+[The computed appeal deadline for this notice was December 2, 2026 at noon —
+already past when this notice is dated December 5.]
+
+You may request an expedited review from the Quality Improvement
+Organization: Island Quality Review Org — (808) 555-0199.
+
+To ask for an expedited review, call the Quality Improvement Organization
+listed on this notice no later than noon on the day before your last covered
+day. Keep a record of your call.

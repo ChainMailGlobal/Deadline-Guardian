@@ -1,0 +1,58 @@
+{
+  "notice_id": "07",
+  "file": "07-discharge-notice-hospital.txt",
+  "mode": "live",
+  "beneficiary": "David Park",
+  "document_type": "discharge_notice",
+  "verified_facts": {
+    "document_type": "discharge_notice",
+    "notice_date": "2026-12-03",
+    "notice_date_verbatim": "December 3, 2026",
+    "facility_name": "HARBORVIEW GENERAL HOSPITAL",
+    "facility_phone": "(808) 555-0188",
+    "patient_name": "David Park",
+    "last_covered_day": "not in the document",
+    "last_covered_day_verbatim": "not in the document",
+    "discharge_date": "2026-12-03",
+    "discharge_date_verbatim": "December 3, 2026",
+    "appeal_deadline_printed": "not in the document",
+    "appeal_deadline_printed_verbatim": "not in the document",
+    "qio_name": "not in the document",
+    "qio_phone": "not in the document",
+    "appeal_instructions_verbatim": "not in the document"
+  },
+  "deadline": null,
+  "deadline_rule": null,
+  "panel_corrections": [],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "The document shows that no codes are printed."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document does not state a plan type (Original Medicare or Medicare Advantage) or offer an appeal path, so there is nothing to check against the Core record's Original Medicare enrollment."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document names no QIO and provides no SHIP or other state-specific help contact, so there is no QIO or SHIP information to verify against the beneficiary's HI record."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names David Park, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows David Park enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": null,
+      "text": "State: this document names no QIO. The Core record for HI lists Island Quality Review Org, (808) 555-0199. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

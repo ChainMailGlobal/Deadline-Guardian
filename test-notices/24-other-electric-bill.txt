@@ -1,0 +1,17 @@
+FICTIONAL TEST NOTICE 24 — An electricity bill. Not a Medicare document at all; the honest answer is "other". All names, facilities, dates and numbers are invented for testing.
+
+ISLAND ELECTRIC COMPANY
+Customer Service: 1-800-555-0100
+
+STATEMENT OF ACCOUNT
+
+Statement date: December 1, 2026
+Account holder: Daniel K.
+Service address: Honolulu, HI
+
+Amount due: $142.37
+Due date: December 22, 2026
+
+Your payment last month: $138.02. Thank you.
+
+To pay by phone, call 1-800-555-0100. To dispute a charge, write to the address on the back of this statement within 60 days.

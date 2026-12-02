@@ -1,0 +1,64 @@
+{
+  "notice_id": "09",
+  "file": "09-nomnc-dates-in-words.txt",
+  "mode": "live",
+  "beneficiary": "Thomas Abe",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-12-02",
+    "notice_date_verbatim": "the second of December, two thousand twenty-six",
+    "facility_name": "PALMS REHABILITATION CENTER",
+    "facility_phone": "(808) 555-0117",
+    "patient_name": "Thomas Abe",
+    "last_covered_day": "2026-12-10",
+    "last_covered_day_verbatim": "the tenth day of December, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "not in the document",
+    "appeal_deadline_printed_verbatim": "not in the document",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-09",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-09T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "The document shows that no codes are printed."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but it offers an expedited QIO review from Island Quality Review Org (808) 555-0199, which is the correct appeal path for a NOMNC under Original Medicare. This is consistent with the Core record's Original Medicare (Parts A and B) enrollment, and no Medicare Advantage plan reconsideration path is offered."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the HI core record. No SHIP contact is mentioned in the document."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Thomas Abe, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Thomas Abe enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

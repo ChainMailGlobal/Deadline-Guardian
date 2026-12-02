@@ -1,0 +1,83 @@
+{
+  "notice_id": "17",
+  "file": "17-denial-letter-plan.txt",
+  "mode": "live",
+  "beneficiary": "Karen Ito",
+  "document_type": "denial_letter",
+  "verified_facts": {
+    "document_type": "denial_letter",
+    "notice_date": "2026-12-02",
+    "notice_date_verbatim": "December 2, 2026",
+    "facility_name": "IslandCare Advantage",
+    "facility_phone": "not in the document",
+    "patient_name": "Karen Ito",
+    "last_covered_day": "2026-12-04",
+    "last_covered_day_verbatim": "December 4, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "not in the document",
+    "appeal_deadline_printed_verbatim": "not in the document",
+    "qio_name": "not in the document",
+    "qio_phone": "not in the document",
+    "appeal_instructions_verbatim": "To ask for a reconsideration, call IslandCare Advantage at (808) 555-0100 or write to the address at the top of this letter."
+  },
+  "deadline": {
+    "date": "2027-01-31",
+    "time": "23:59",
+    "timeLabel": "11:59pm (end of day)",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2027-02-01T09:59:00.000Z"
+  },
+  "deadline_rule": "within 60 days of the date of the denial letter",
+  "panel_corrections": [
+    {
+      "specialist": "Dates specialist",
+      "field": "last_covered_day",
+      "from": "not in the document",
+      "to": "2026-12-04"
+    },
+    {
+      "specialist": "Dates specialist",
+      "field": "last_covered_day_verbatim",
+      "from": "not in the document",
+      "to": "December 4, 2026"
+    },
+    {
+      "specialist": "Identity specialist",
+      "field": "facility_name",
+      "from": "not in the document",
+      "to": "IslandCare Advantage"
+    }
+  ],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "No codes are printed in the document."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document is from IslandCare Advantage, a Medicare Advantage plan matching the Core record, and it correctly offers appeal via plan reconsideration within 60 days."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document names no QIO and provides no SHIP or other state-specific help contact, so the Hawaii QIO (Island Quality Review Org) and Hawaii SHIP cannot be verified from this letter."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Karen Ito, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the letter is from IslandCare Advantage, the plan on the Core record (Medicare Advantage) — the reconsideration path on the card is that plan's path."
+    },
+    {
+      "specialist": "state",
+      "ok": null,
+      "text": "State: this document names no QIO. The Core record for HI lists Island Quality Review Org, (808) 555-0199. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

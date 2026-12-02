@@ -1,0 +1,25 @@
+FICTIONAL TEST NOTICE 05 — printed deadline disagrees with the rule. All names, facilities, dates and numbers are invented for testing.
+
+PALMS REHABILITATION CENTER
+(808) 555-0117
+
+NOTICE OF MEDICARE NON-COVERAGE (NOMNC)
+
+Date of notice: November 28, 2026
+Patient: Alice Ferreira
+
+Dear Alice Ferreira,
+
+Medicare coverage for your rehabilitation stay at Palms Rehabilitation Center
+will end. Your last covered day is December 4, 2026.
+
+This notice prints the appeal deadline as December 4, 2026 by 5:00pm.
+[That printed deadline is wrong: it is the last covered day itself, not noon
+on the day before. The computed rule governs.]
+
+You may request an expedited review from the Quality Improvement
+Organization: Island Quality Review Org — (808) 555-0199.
+
+To ask for an expedited review, call the Quality Improvement Organization
+listed on this notice no later than noon on the day before your last covered
+day. Keep a record of your call.

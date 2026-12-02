@@ -1,0 +1,64 @@
+{
+  "notice_id": "02",
+  "file": "02-nomnc-monday-last-covered-day.txt",
+  "mode": "live",
+  "beneficiary": "Robert Chen",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-12-05",
+    "notice_date_verbatim": "December 5, 2026",
+    "facility_name": "PALMS REHABILITATION CENTER",
+    "facility_phone": "(808) 555-0117",
+    "patient_name": "Robert Chen",
+    "last_covered_day": "2026-12-07",
+    "last_covered_day_verbatim": "Monday, December 7, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "2026-12-06",
+    "appeal_deadline_printed_verbatim": "December 6 by noon",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-06",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-06T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "No codes are printed in the document."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document is consistent with Original Medicare as in the core record, and its expedited QIO review path is the correct appeal path for a NOMNC."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI. The document does not mention SHIP, so no SHIP contact is provided to verify."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Robert Chen, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Robert Chen enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "notice_id": "04",
+  "file": "04-nomnc-missing-qio-phone.txt",
+  "mode": "live",
+  "beneficiary": "Henry Okafor",
+  "document_type": "NOMNC",
+  "verified_facts": {
+    "document_type": "NOMNC",
+    "notice_date": "2026-12-02",
+    "notice_date_verbatim": "December 2, 2026",
+    "facility_name": "SUNSET GARDENS CARE CENTER",
+    "facility_phone": "(808) 555-0142",
+    "patient_name": "Henry Okafor",
+    "last_covered_day": "2026-12-09",
+    "last_covered_day_verbatim": "December 9, 2026",
+    "discharge_date": "not in the document",
+    "discharge_date_verbatim": "not in the document",
+    "appeal_deadline_printed": "not in the document",
+    "appeal_deadline_printed_verbatim": "not in the document",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "not in the document",
+    "appeal_instructions_verbatim": "To ask for an expedited review, call the Quality Improvement Organization listed on this notice no later than noon on the day before your last covered day. Keep a record of your call."
+  },
+  "deadline": {
+    "date": "2026-12-08",
+    "time": "12:00",
+    "timeLabel": "12:00pm noon",
+    "timezone": "Pacific/Honolulu",
+    "instant": "2026-12-08T22:00:00.000Z"
+  },
+  "deadline_rule": "noon on the day before the last covered day",
+  "panel_corrections": [
+    {
+      "specialist": "Identity specialist",
+      "field": "qio_name",
+      "from": "Island Quality Review Org.",
+      "to": "Island Quality Review Org"
+    }
+  ],
+  "panel_findings": [
+    {
+      "specialist": "Medicare code checker",
+      "finding": "The document shows that no codes are printed."
+    },
+    {
+      "specialist": "Medicare plan checker",
+      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but its NOMNC expedited QIO review path matches the Core record's Original Medicare enrollment and is the correct appeal path for that plan type."
+    },
+    {
+      "specialist": "State checker",
+      "finding": "The document names Island Quality Review Org, matching the HI QIO in the core record, but no QIO phone number is printed and Hawaii SHIP is not mentioned."
+    }
+  ],
+  "core_checks": [
+    {
+      "specialist": "identity",
+      "ok": true,
+      "text": "Identity: the document names Henry Okafor, matching the family's Core record."
+    },
+    {
+      "specialist": "plan",
+      "ok": true,
+      "text": "Plan: the Core record shows Henry Okafor enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
+    },
+    {
+      "specialist": "state",
+      "ok": true,
+      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+[
+  {
+    "beneficiary_name": "Martha Ellison",
+    "note": "Fictional demo record. Martha's arc: notices 01, 06, 23.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Martha Ellison",
+      "poa_holder": {
+        "name": "Daniel Ellison",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Claire Ellison",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Robert Chen",
+    "note": "Fictional demo record. Robert's arc: notices 02, 15.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Robert Chen",
+      "poa_holder": {
+        "name": "Mei Chen",
+        "relationship": "daughter"
+      },
+      "authorized_speaker": {
+        "name": "Kevin Chen",
+        "relationship": "son"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Grace Nakamura",
+    "note": "Fictional demo record. Grace's arc: notices 03, 16.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Grace Nakamura",
+      "poa_holder": {
+        "name": "Kenji Nakamura",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Aiko Nakamura",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Henry Okafor",
+    "note": "Fictional demo record. Henry's arc: notices 04, 18.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Henry Okafor",
+      "poa_holder": {
+        "name": "Adaeze Okafor",
+        "relationship": "daughter"
+      },
+      "authorized_speaker": {
+        "name": "Chidi Okafor",
+        "relationship": "son"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Alice Ferreira",
+    "note": "Fictional demo record. Alice's arc: notices 05, 22.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Alice Ferreira",
+      "poa_holder": {
+        "name": "Marco Ferreira",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Lucia Ferreira",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "David Park",
+    "note": "Fictional demo record. David's arc: notices 07, 13.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "David Park",
+      "poa_holder": {
+        "name": "Jisoo Park",
+        "relationship": "daughter"
+      },
+      "authorized_speaker": {
+        "name": "Minho Park",
+        "relationship": "son"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Susan Reyes",
+    "note": "Fictional demo record. Susan's arc: notices 08, 14.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Susan Reyes",
+      "poa_holder": {
+        "name": "Carlos Reyes",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Maria Reyes",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Thomas Abe",
+    "note": "Fictional demo record. Thomas's arc: notices 09, 19.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Thomas Abe",
+      "poa_holder": {
+        "name": "Keiko Abe",
+        "relationship": "daughter"
+      },
+      "authorized_speaker": {
+        "name": "Hiro Abe",
+        "relationship": "son"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Karen Ito",
+    "note": "Fictional demo record. Karen's arc: notices 10, 17. The only demo family enrolled in a Medicare Advantage plan — her denial letter (17) is checked against this enrolled plan.",
+    "plan_name": "IslandCare Advantage",
+    "plan_type": "Medicare Advantage",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Karen Ito",
+      "poa_holder": {
+        "name": "Takeshi Ito",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Naomi Ito",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "IslandCare Advantage representative form",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Joseph Almeida",
+    "note": "Fictional demo record. Joseph's arc: notices 11, 21.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Joseph Almeida",
+      "poa_holder": {
+        "name": "Ana Almeida",
+        "relationship": "daughter"
+      },
+      "authorized_speaker": {
+        "name": "Rui Almeida",
+        "relationship": "son"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  },
+  {
+    "beneficiary_name": "Yuki Tanaka",
+    "note": "Fictional demo record. Yuki's arc: notice 20.",
+    "plan_name": "Original Medicare",
+    "plan_type": "Original Medicare (Parts A and B)",
+    "qio_name": "Island Quality Review Org",
+    "qio_phone": "(808) 555-0199",
+    "ship_name": "Hawaii SHIP — State Health Insurance Assistance Program",
+    "ship_phone": "(808) 555-0176",
+    "state": "HI",
+    "authorization": {
+      "grantor": "Yuki Tanaka",
+      "poa_holder": {
+        "name": "Satoshi Tanaka",
+        "relationship": "son"
+      },
+      "authorized_speaker": {
+        "name": "Hana Tanaka",
+        "relationship": "daughter"
+      },
+      "instruments": [
+        {
+          "instrument": "Durable Power of Attorney",
+          "unlocks": "Facility care conferences and financial decisions",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare authorized representative appointment (CMS-1696)",
+          "unlocks": "Medicare appeals and contractor correspondence",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "SSA representative payee appointment",
+          "unlocks": "Social Security — SSA does not honor a POA; its own appointment is required",
+          "status": "signed copy in the vault (fictional)"
+        },
+        {
+          "instrument": "Medicare contractor correspondence authorization",
+          "unlocks": "Plan calls and reconsideration requests",
+          "status": "signed copy in the vault (fictional)"
+        }
+      ],
+      "sibling_rules": "All siblings see every notice record in the Core. Only the POA holder signs. Any sibling may call the QIO to open a review. Designations are revocable by the grantor alone, and every action taken under an authorization is logged against it."
+    }
+  }
+]
