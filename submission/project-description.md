@@ -103,20 +103,21 @@ the one simple screen handed to a loved one.
 against the real muse-ember-1.0 API over a corpus of 24 fictional
 notices (288 calls: one extraction, seven specialists, and four
 language specialists per notice) for a total of
-$0.2737; the committed trace (trace/prompt-token-trace.csv) logs every
+$0.2886; the committed trace (trace/prompt-token-trace.csv) logs every
 call's tokens and cost, and the app hard-stops at $9.00 of the $10 budget
 in code. The live runs earned their keep: the first surfaced a real
 Ember behavior — reasoning tokens consuming the output cap — which I
 diagnosed with a one-word probe call and fixed by raising the cap and
 reporting finish_reason, and the live model caught an error in my own test
 fixture (notice 11's printed deadline, which my canned data had wrong).
-In the panel run, the specialists corrected nine fields across six
-notices: on a plan denial letter, the Dates specialist recovered the
+In the final panel run, the specialists corrected seven fields across
+four notices: on a plan denial letter, the Dates specialist recovered the
 last covered day the first read had missed and the Identity specialist
 recovered the issuing plan's name — each correction shown on the card
 under its specialist's name — and on notice 19, the Core check flagged
-that the QIO number in the document, though internally correct, differs
-from the QIO number in the family's own record: verify before calling.
+that neither QIO number printed in the document — its header and its
+body disagree with each other — matches the QIO number in the family's
+own record: verify before calling.
 The corpus deliberately includes
 the bad cases: a notice with no last covered day (no deadline is
 invented), a notice delivered after its deadline passed (the card says
@@ -132,7 +133,7 @@ rule families above are the scope.
 **Why Ember is the feature.** At frontier-model prices, a tool like this
 cannot be free for the families who need it most. At Ember's unit cost,
 a family's notice costs a fraction of a cent — the entire 24-notice
-development corpus cost twenty-seven cents. The arithmetic is what makes "free
+development corpus cost twenty-nine cents. The arithmetic is what makes "free
 for every caregiver" a plan instead of a slogan. Deadline Guardian is
 the deadline core of a larger day-zero caregiver navigator (Setchan AI):
 the guide you never knew you needed, until you need it. In Setchan, the

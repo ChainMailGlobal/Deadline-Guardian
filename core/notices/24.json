@@ -27,15 +27,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document is an electricity bill, not a Medicare document, so it contains no Medicare plan type (Original Medicare or Medicare Advantage) and no Medicare appeal path to verify."
+      "finding": "This document is not a Medicare document but an electricity bill, so no Medicare plan type (Original Medicare or Medicare Advantage) or Medicare appeal path is present."
     },
     {
       "specialist": "State checker",
-      "finding": "The document contains no QIO name and no SHIP or other state-specific Medicare help contact, so the state slice is absent and cannot be verified."
+      "finding": "No QIO or SHIP/state-specific Medicare help is mentioned in this document, so the state slice is absent. The document is an electricity bill for Honolulu, HI, not a Medicare notice."
     }
   ],
   "core_checks": [

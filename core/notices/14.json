@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document offers immediate Quality Improvement Organization review under the Important Message from Medicare, which is the correct appeal path for Original Medicare and matches the core record's Original Medicare (Parts A and B) enrollment. No Medicare Advantage plan reconsideration path is offered, so there is no plan-type mismatch in this slice."
+      "finding": "The document offers expedited QIO review for a discharge appeal, which is the correct path for Original Medicare and matches Susan Reyes's Original Medicare enrollment in the Core record, with no Medicare Advantage reconsideration path offered."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record QIO for HI, so it is correct for the beneficiary's state. The document does not mention Hawaii SHIP or its phone number."
+      "finding": "The document's QIO, Island Quality Review Org at (808) 555-0199, matches the Core record for Susan Reyes in HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

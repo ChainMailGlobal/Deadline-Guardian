@@ -4,7 +4,7 @@
 > specialists checks every document, explanations run in four
 > languages (English, Japanese, Spanish, Tagalog), the calm card is
 > the **caregiver's** card, and the live run of record is 288 Ember
-> calls / $0.2737. The canonical narration for the manga and
+> calls / $0.2886. The canonical narration for the manga and
 > split-screen cuts is `demo/voiceover-script-final.md`.
 
 All documents shown are the fictional test notices in `test-notices/`.
@@ -86,10 +86,10 @@ words to say. Nothing else."
 
 ## 2:45–3:00 — The arithmetic, and the close (DK on camera)
 
-[On screen: the trace file — 288 live Ember calls, $0.2737 total.]
+[On screen: the trace file — 288 live Ember calls, $0.2886 total.]
 
 DK: "The full run — twenty-four notices, two hundred eighty-eight live
-Ember calls — cost twenty-seven cents of the ten-dollar budget. Every
+Ember calls — cost twenty-nine cents of the ten-dollar budget. Every
 call is logged, and the app hard-stops at nine dollars, in code. At
 Ember's cost, this can be free for every family that needs it. Deadline
 Guardian: the caregiver guide you never knew you needed — until you

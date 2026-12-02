@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The NOMNC offers expedited QIO review from Island Quality Review Org (808) 555-0199, which is the correct appeal path for Original Medicare and matches the core record's Original Medicare enrollment and QIO, with no Medicare Advantage plan reconsideration path offered."
+      "finding": "The document is consistent with Susan Reyes's Original Medicare enrollment in the Core record, and its offered appeal path — expedited review by the QIO, Island Quality Review Org — is the correct path for a NOMNC under Original Medicare, not a Medicare Advantage plan reconsideration."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the Core record for HI. The document does not mention SHIP, so no SHIP contact is provided to verify."
+      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the Core record for HI. The document does not mention SHIP, so no SHIP contact is present to verify."
     }
   ],
   "core_checks": [

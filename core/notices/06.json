@@ -31,11 +31,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document contains no plan type and no appeal language, so no plan or appeal-path information is present to verify against the Core record's Original Medicare enrollment."
+      "finding": "The document states no Medicare plan type and offers no appeal path, so there is nothing to check against the Core record's Original Medicare enrollment. No plan or appeal-path error is present in the extraction."
     },
     {
       "specialist": "State checker",
-      "finding": "The document contains no QIO or SHIP information, so there is no state-specific contact to verify against the Hawaii core record."
+      "finding": "The document names no QIO or SHIP, so there are no state-specific contacts to verify for Martha Ellison's state HI."
     }
   ],
   "core_checks": [

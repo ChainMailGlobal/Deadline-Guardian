@@ -20,6 +20,8 @@
 //   app-card19-core.png   notice 19 scrolled to the Core checks (the
 //                         State check flags the number against the Core)
 //   app-card01-words.png  notice 01 scrolled to "In plain words"
+//   app-card01-sources.png notice 01 scrolled to the Sources section
+//                         (code-attached citations, Dec 2 rebuild)
 //   app-calm01.png        notice 01's caregiver calm card
 //   app-usage.png         page top after a run — the meter line with
 //                         the notice's Ember checks / tokens / cost
@@ -73,7 +75,7 @@ const shot = (name) => page.screenshot({ path: join(OUT, name) });
 async function scrollTextIntoView(needle, offset = 70) {
   await page.evaluate(
     (needle, offset) => {
-      const els = [...document.querySelectorAll("#output p, #output h2")];
+      const els = [...document.querySelectorAll("#output p, #output h2, #output h3")];
       const el = els.find((e) => e.textContent.includes(needle));
       if (!el) throw new Error(`anchor not found: ${needle}`);
       const y = el.getBoundingClientRect().top + window.scrollY - offset;
@@ -125,6 +127,8 @@ await scrollTextIntoView("Next three steps, in order:");
 await shot("app-card01-steps.png");
 await scrollTextIntoView("In plain words:");
 await shot("app-card01-words.png");
+await scrollTextIntoView("Sources:", 60);
+await shot("app-card01-sources.png");
 await page.evaluate(() => {
   const calm = document.querySelector("#output .card.calm");
   window.scrollTo(0, calm.getBoundingClientRect().top + window.scrollY - 12);

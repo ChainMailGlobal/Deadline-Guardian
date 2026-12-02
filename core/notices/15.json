@@ -19,30 +19,23 @@
     "appeal_deadline_printed_verbatim": "not in the document",
     "qio_name": "Island Quality Review Org",
     "qio_phone": "(808) 555-0199",
-    "appeal_instructions_verbatim": "To ask for a review, call:\nIsland Quality Review Org\n(808) 555-0199"
+    "appeal_instructions_verbatim": "If you believe you are being discharged too soon, you have the right to ask for an immediate review by the Quality Improvement Organization. You must ask no later than the day you are discharged. To ask for a review, call: Island Quality Review Org (808) 555-0199"
   },
   "deadline": null,
   "deadline_rule": null,
-  "panel_corrections": [
-    {
-      "specialist": "Rights specialist",
-      "field": "appeal_instructions_verbatim",
-      "from": "To ask for a review, call: Island Quality Review Org (808) 555-0199",
-      "to": "To ask for a review, call:\nIsland Quality Review Org\n(808) 555-0199"
-    }
-  ],
+  "panel_corrections": [],
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "No codes are printed in the document."
+      "finding": "The document shows that no codes are printed."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not identify a Medicare Advantage plan and instead offers expedited QIO review, which is consistent with the Core record's Original Medicare (Parts A and B) enrollment."
+      "finding": "The document does not explicitly name Original Medicare or a Medicare Advantage plan, but it offers an expedited QIO review through Island Quality Review Org, which is the correct path for the Core record's Original Medicare enrollment and not a Medicare Advantage reconsideration."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record QIO for HI beneficiary Robert Chen. No SHIP contact is listed in the document to verify."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for Robert Chen in HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

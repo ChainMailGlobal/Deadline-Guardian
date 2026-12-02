@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The NOMNC offers expedited QIO review, which is the correct appeal path for Original Medicare (Parts A and B) per the core record, and it does not offer a Medicare Advantage plan reconsideration path."
+      "finding": "The NOMNC offers expedited QIO review, which is the correct appeal path for an Original Medicare non-coverage notice and matches the Core record's Original Medicare (Parts A and B) enrollment; it does not offer a Medicare Advantage plan reconsideration."
     },
     {
       "specialist": "State checker",
-      "finding": "The QIO name Island Quality Review Org matches the Core record for Thomas Abe's state HI, but the document's QIO phones (808) 555-0194 and (808) 555-0149 do not match the Core QIO phone (808) 555-0199. No Hawaii SHIP name or phone is listed in the document."
+      "finding": "The QIO name Island Quality Review Org matches the Core record for HI, but neither QIO phone in the document, (808) 555-0194 in the header nor (808) 555-0149 in the body, matches the Core QIO phone (808) 555-0199. The document lists no Hawaii SHIP contact."
     }
   ],
   "core_checks": [

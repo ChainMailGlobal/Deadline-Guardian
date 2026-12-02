@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document is consistent with Original Medicare as in the core record, and its expedited QIO review path is the correct appeal path for a NOMNC."
+      "finding": "The document offers an expedited QIO review, which is the correct appeal path for a NOMNC under Original Medicare, matching the Core record's Original Medicare (Parts A and B) enrollment."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI. The document does not mention SHIP, so no SHIP contact is provided to verify."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI beneficiary Robert Chen. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

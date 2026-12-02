@@ -34,15 +34,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "No plan type or appeal path information is readable in the document, so the Medicare coverage type and whether the appeal path is correct cannot be determined."
+      "finding": "The document contains no readable coverage or appeal information, so the plan type and appeal path cannot be determined."
     },
     {
       "specialist": "State checker",
-      "finding": "No QIO, beneficiary state, or SHIP contact is legible in the document, so the state slice cannot be verified."
+      "finding": "No QIO, beneficiary state, or SHIP contact is readable in the document, so state-specific QIO and help-line accuracy cannot be verified."
     }
   ],
   "core_checks": [

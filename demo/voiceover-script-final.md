@@ -40,7 +40,7 @@ video stream untouched):
   coverage date on notice 17; the phone was NOT recovered, and the
   line now says so honestly ("not in the document"; never invents).
 - **[2:19]** — the live run's real numbers: twenty-four notices,
-  two hundred eighty-eight calls, twenty-seven cents.
+  two hundred eighty-eight calls, twenty-nine cents.
 - **[1:33] (DK, Dec 2, later)** — Rule 3's replacement line still
   centered DK ("Nobody was watching how I looked"). Per DK: when
   it's not about you, it should be about the person you're giving
@@ -105,7 +105,7 @@ your team."
 
 **[2:19 — Rule 6: Leave an imprint]**
 "Rule six: leave an imprint. The Guardian ran live on Ember:
-twenty-four notices, two hundred eighty-eight calls, twenty-seven
+twenty-four notices, two hundred eighty-eight calls, twenty-nine
 cents of the ten-dollar budget. At that cost, this can be free for
 every family that needs it."
 

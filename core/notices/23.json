@@ -29,36 +29,33 @@
     "instant": "2026-12-10T22:00:00.000Z"
   },
   "deadline_rule": "noon on the day before the last covered day",
-  "panel_corrections": [],
+  "panel_corrections": [
+    {
+      "specialist": "Identity specialist",
+      "field": "patient_name",
+      "from": "not in the document",
+      "to": "Martha Ellison"
+    }
+  ],
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document is consistent with Original Medicare and offers the correct expedited QIO review path for a NOMNC, matching the Core record's plan and QIO contact."
+      "finding": "The document does not explicitly state whether coverage is Original Medicare or Medicare Advantage, so there is no plan type to check against the Core record. As a Notice of Medicare Non-Coverage, it offers expedited Quality Improvement Organization review, which is the correct appeal path for a NOMNC."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Hawaii (HI) QIO in the core record. No SHIP contact is listed in the document to verify."
+      "finding": "The document does not state the beneficiary's state and does not mention SHIP, so the QIO named, Island Quality Review Org, cannot be verified as serving the beneficiary's state from the document."
     }
   ],
   "core_checks": [
     {
       "specialist": "identity",
-      "ok": true,
-      "text": "Identity: the document names Martha Ellison, matching the family's Core record."
-    },
-    {
-      "specialist": "plan",
-      "ok": true,
-      "text": "Plan: the Core record shows Martha Ellison enrolled in Original Medicare (Original Medicare (Parts A and B)); no plan reconsideration arises from this document — the path on the card stands."
-    },
-    {
-      "specialist": "state",
-      "ok": true,
-      "text": "State: the Core record's state is HI; the QIO on this document (Island Quality Review Org, (808) 555-0199) is the QIO of record for HI. State help: Hawaii SHIP — State Health Insurance Assistance Program, (808) 555-0176."
+      "ok": null,
+      "text": "No family Core record matched this document — the panel worked from the document alone, and nothing was assumed."
     }
   ]
 }

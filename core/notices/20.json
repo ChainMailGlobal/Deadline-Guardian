@@ -50,11 +50,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document aligns with the Core record's Original Medicare (Parts A and B) enrollment and offers the correct appeal path for a NOMNC — expedited review by the QIO, Island Quality Review Org at (808) 555-0199."
+      "finding": "The document is consistent with Yuki's Original Medicare enrollment and correctly offers expedited QIO review for a NOMNC, listing Island Quality Review Org (808) 555-0199 as in the Core record."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is mentioned in the document."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for beneficiary Yuki Tanaka in HI. The document does not mention Hawaii SHIP or any state-specific SHIP contact."
     }
   ],
   "core_checks": [

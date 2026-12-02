@@ -35,15 +35,15 @@ submittable as-is.
 | 1:33 | Panel 3 — the walker | Rule 3: It's not about you. |
 | 1:44 | Panel 4 — the worst night (**extra hand fixed**) | Rule 4: Persistence trumps talent. Notice 17's recovered fields; "not in the document" is an answer. |
 | 2:04 | Panel 5 — bedside, the Arizona iced tea | Rule 5: Make excellent mistakes. |
-| 2:19 | Panel 6 — the lantern ceremony | Rule 6: Leave an imprint. 24 notices, 288 calls, twenty-seven cents. |
+| 2:19 | Panel 6 — the lantern ceremony | Rule 6: Leave an imprint. 24 notices, 288 calls, twenty-nine cents. |
 | 2:34 | Panel 7 — everyone has the phone | Rule 7 (DK's): "You are not alone. Ask Caregiver, and it will give you the numbers to call, and the help you seek, from people that can help. You are not alone." |
-| 2:47 | End card | Built entirely with Muse Ember · $0.2737 of $10 · tagline verbatim. |
+| 2:47 | End card | Built entirely with Muse Ember · $0.2886 of $10 · tagline verbatim. |
 
 The canonical narration DK records from is
 `demo/voiceover-script-final.md`. The filmed script
 (`demo/script-3min.md`) is the on-camera variant of the same beats,
 updated to the same facts (specialist panel, four languages,
-caregiver's calm card, 288 calls / $0.2737).
+caregiver's calm card, 288 calls / $0.2886).
 
 ## Split-screen re-cut (DK's direction, Wed Dec 2, 2026)
 
@@ -121,6 +121,31 @@ changes, both DK's direction or DK's catch:
   hand flat on the table, hair uninterrupted), and the end card
   (170s) carries 288 live calls / $0.2737. Full decode scan: no
   errors. Runtime 172.49s.
+- **Finish build (Dec 2, later still — the shipped file now):**
+  rebuilt after the FINAL live panel run (288 calls, $0.2886 —
+  the run whose live cards all carry Sources sections) and the
+  app-screen re-capture. Segment C now closes on the card's
+  Sources section (deadline → panel → citations), and the end
+  card carries the final run's exact numbers ($0.2886). Verified
+  on the shipped mp4 itself: full faster-whisper transcription —
+  NOMNC full name at 0:18–0:22; "single source of truth and
+  identity" at 1:05–1:08; the four-language choice at 1:18–1:24;
+  Rule 3 at 1:33–1:44 ending "my biggest pain point. It still
+  is."; Rule 4 at 1:49–2:02 with no phone claim; Rule 5 at
+  2:07–2:18 with medication management / checks / reminders.
+  String sweep: no "t-shirt," "sweat," "second read,"
+  "seventy-two," "72 calls," "ten cents," "for mom," or
+  two-language-only list. Frame grabs: 70s shows the Sources
+  section on the app card ([1]–[6], ending with the CMS-10123
+  rule citation); 115s panel 4, exactly two hands; 145s split
+  still running with the deadline line carrying its [6]
+  citation; 170s end card "288 live calls · $0.2886". Full
+  decode scan clean. Runtime 172.49s. One known placeholder
+  discrepancy: the synthesized narration track still says "27
+  cents" at 2:23 — it was synthesized before the final run
+  landed at $0.2886. The canonical script now reads twenty-nine
+  cents, the end card carries the exact figure, and DK's own
+  recording (from the updated script) resolves the audio.
 - Panel 4 hand correction (Dec 2, later): the panel 4 inherited from
   v2 — the Dec 1 standalone fix — still carried the v6 sheet's extra
   hand pressed on the head (three hands total). The close segment's

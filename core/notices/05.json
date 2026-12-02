@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document offers expedited QIO review from Island Quality Review Org, which is the correct appeal path for an Original Medicare NOMNC and matches the core record's Original Medicare enrollment, with no Medicare Advantage plan reconsideration path offered."
+      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but its NOMNC expedited QIO review path is the correct path for that notice type and is consistent with the Core record's Original Medicare (Parts A and B) enrollment."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org - (808) 555-0199, matches the HI core record. The document does not mention SHIP, so no SHIP contact can be verified."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI. The document does not mention SHIP, so no SHIP contact can be verified."
     }
   ],
   "core_checks": [

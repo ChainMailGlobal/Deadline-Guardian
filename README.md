@@ -147,9 +147,11 @@ notice, phase, tokens, cost, running total. The spend ledger
 (`app/src/spendLedger.js`) enforces a **hard stop at $9.00** in code: past
 that point the app refuses further model calls. The full live pass over
 all 24 notices — 288 Ember calls (one extraction, seven specialists, and
-four language specialists per notice) — cost **$0.2737** in total (the
-earlier Dec 1 pass, 72 calls, cost $0.1032; total Ember spend for the
-whole project is about $0.39 of the $10 budget). At
+four language specialists per notice) — cost **$0.2886** in total (the
+earlier Dec 1 pass, 72 calls, cost $0.1032; counting every live pass —
+the Dec 1 pass, the first panel run, a crashed partial re-run, and this
+final run — total Ember spend for the whole project is about $0.80 of
+the $10 budget). At
 Ember's unit cost, a family's notice costs about a cent fully verified:
 free is
 sustainable for the people who need this most. The arithmetic is the

@@ -33,15 +33,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "No codes are printed in the document."
+      "finding": "The document shows that no codes are printed."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document aligns with the Core record's Original Medicare (Parts A and B) enrollment and correctly offers the NOMNC appeal path of expedited QIO review by Island Quality Review Org at (808) 555-0199, with no incorrect Medicare Advantage reconsideration path."
+      "finding": "The document aligns with the Core record's Original Medicare enrollment, and the expedited QIO review it offers is the correct appeal path for a NOMNC under Original Medicare."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is listed in the document."
+      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the Core record for HI. No SHIP contact is mentioned in the document."
     }
   ],
   "core_checks": [

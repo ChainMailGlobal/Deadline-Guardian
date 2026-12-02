@@ -33,15 +33,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but it offers an expedited QIO review from Island Quality Review Org (808) 555-0199, which is the correct appeal path for a NOMNC under Original Medicare. This is consistent with the Core record's Original Medicare (Parts A and B) enrollment, and no Medicare Advantage plan reconsideration path is offered."
+      "finding": "The document is a NOMNC consistent with the Core record's Original Medicare enrollment, and it correctly offers expedited review through the QIO, Island Quality Review Org at (808) 555-0199, rather than a Medicare Advantage plan reconsideration."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the HI core record. No SHIP contact is mentioned in the document."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI beneficiary Thomas Abe. No SHIP contact is listed in the document to verify."
     }
   ],
   "core_checks": [

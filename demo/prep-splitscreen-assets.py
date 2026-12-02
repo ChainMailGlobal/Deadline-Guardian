@@ -86,7 +86,7 @@ c4.save(f"{OUT}/panel4-canvas.png")
 # Half-frame version for the full-length split close (segH left side)
 canvas_fit_h(P4).save(f"{OUT}/mangaH.png")
 
-# End card — v2's layout, updated live numbers (288 calls, $0.2737)
+# End card — v2's layout, updated live numbers (288 calls, $0.2886)
 W, H = 1920, 1080
 card = Image.new("RGB", (W, H), CREAM)
 d = ImageDraw.Draw(card)
@@ -102,7 +102,7 @@ def centered(y, text, font_path, size, color):
 
 centered(345, "DEADLINE GUARDIAN", BOLD, 92, TEAL)
 centered(505, "Built entirely with Muse Ember", REG, 44, (30, 30, 30))
-centered(565, "24 notices · 288 live calls · $0.2737 of the $10 budget", REG, 40, (30, 30, 30))
+centered(565, "24 notices · 288 live calls · $0.2886 of the $10 budget", REG, 40, (30, 30, 30))
 centered(645, "The caregiver guide you never knew you needed. (Until you need it)", BOLD, 44, (30, 30, 30))
 centered(705, "A Setchan AI project — Daniel Kaneshiro", REG, 36, (30, 30, 30))
 card.save(f"{OUT}/endcard.png")

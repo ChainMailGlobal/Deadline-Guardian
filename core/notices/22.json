@@ -33,15 +33,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "No codes are printed in the document."
+      "finding": "The document shows no codes are printed."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document offers expedited QIO review through Island Quality Review Org for this NOMNC, which is the correct appeal path for Original Medicare and matches the Core record's Original Medicare enrollment, with no Medicare Advantage plan reconsideration path present."
+      "finding": "The document does not explicitly state the plan type, but its NOMNC expedited QIO review through Island Quality Review Org (808) 555-0199 is the correct appeal path for Original Medicare. This matches Alice's Core record enrollment in Original Medicare (Parts A and B) and the listed QIO name and phone."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record QIO for HI. No SHIP contact is listed in the document."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for Alice Ferreira in HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

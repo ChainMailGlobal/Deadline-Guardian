@@ -33,15 +33,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The finding is that no codes are printed in the document."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document offers an expedited review from the Quality Improvement Organization, Island Quality Review Org, which is the correct appeal path for a NOMNC under Original Medicare. This matches the core record's Original Medicare enrollment and does not offer a Medicare Advantage plan reconsideration."
+      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but it offers an expedited QIO review for this NOMNC, which is the correct appeal path for Joseph Almeida's Original Medicare coverage in the Core record."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for HI, but the document does not mention Hawaii SHIP or its phone number."
+      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the Core record for HI, so it is correct for the beneficiary's state. No SHIP contact is mentioned in the document to verify."
     }
   ],
   "core_checks": [

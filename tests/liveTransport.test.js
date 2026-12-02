@@ -69,6 +69,59 @@ test("live call shape: Meta base URL, Bearer key, Ember model, usage + cost retu
   assert.equal(parsed.document_type, "NOMNC");
 });
 
+test("empty content (reasoning ate the cap) is retried; usage sums across attempts", async () => {
+  let calls = 0;
+  const t = new LiveEmberTransport({
+    apiKey: FAKE_KEY,
+    fetchImpl: async () => {
+      calls++;
+      if (calls === 1) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            choices: [{ message: { content: null }, finish_reason: "length" }],
+            usage: { prompt_tokens: 1000, completion_tokens: 8192 },
+          }),
+        };
+      }
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          choices: [{ message: { content: "{\"document_type\":\"NOMNC\"}" }, finish_reason: "stop" }],
+          usage: { prompt_tokens: 1000, completion_tokens: 300 },
+        }),
+      };
+    },
+  });
+  const result = await t.extract({ prompt: "x" });
+  assert.equal(calls, 2);
+  assert.equal(JSON.parse(result.text).document_type, "NOMNC");
+  assert.equal(result.promptTokens, 2000);
+  assert.equal(result.completionTokens, 8492);
+});
+
+test("persistent empty content throws after 3 attempts, naming the finish_reason", async () => {
+  let calls = 0;
+  const t = new LiveEmberTransport({
+    apiKey: FAKE_KEY,
+    fetchImpl: async () => {
+      calls++;
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          choices: [{ message: { content: null }, finish_reason: "length" }],
+          usage: { prompt_tokens: 10, completion_tokens: 8192 },
+        }),
+      };
+    },
+  });
+  await assert.rejects(() => t.extract({ prompt: "x" }), /after 3 attempts \(finish_reason: length\)/);
+  assert.equal(calls, 3);
+});
+
 test("HTTP error from the API surfaces as an error, not a silent extraction", async () => {
   const t = new LiveEmberTransport({
     apiKey: FAKE_KEY,

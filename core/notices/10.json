@@ -8,7 +8,7 @@
     "document_type": "NOMNC",
     "notice_date": "2026-12-04",
     "notice_date_verbatim": "December 4, 2026",
-    "facility_name": "Harborview Skilled Nursing",
+    "facility_name": "HARBORVIEW SKILLED NURSING",
     "facility_phone": "(808) 555-0163",
     "patient_name": "Karen Ito",
     "last_covered_day": "2026-12-11",
@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not state a plan name or whether coverage is Original Medicare or Medicare Advantage, so plan type cannot be verified against Karen Ito's enrolled IslandCare Advantage Medicare Advantage plan. The appeal path it offers, expedited review by the QIO Island Quality Review Org, is the correct path for a NOMNC."
+      "finding": "The document does not name a plan type or IslandCare Advantage, but it offers expedited QIO review from Island Quality Review Org (808) 555-0199 by noon the day before the last covered day, which is the correct appeal path for a NOMNC and matches the Core record."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is mentioned in the document."
+      "finding": "The document's QIO, Island Quality Review Org — (808) 555-0199, matches the Core record for Karen Ito's state HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

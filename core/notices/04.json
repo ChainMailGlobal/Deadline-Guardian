@@ -29,26 +29,19 @@
     "instant": "2026-12-08T22:00:00.000Z"
   },
   "deadline_rule": "noon on the day before the last covered day",
-  "panel_corrections": [
-    {
-      "specialist": "Identity specialist",
-      "field": "qio_name",
-      "from": "Island Quality Review Org.",
-      "to": "Island Quality Review Org"
-    }
-  ],
+  "panel_corrections": [],
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "The document shows no codes are printed."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but its NOMNC expedited QIO review path matches the Core record's Original Medicare enrollment and is the correct appeal path for that plan type."
+      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but its NOMNC expedited QIO review is the correct appeal path for Original Medicare and matches the Core record's Original Medicare (Parts A and B) enrollment."
     },
     {
       "specialist": "State checker",
-      "finding": "The document names Island Quality Review Org, matching the HI QIO in the core record, but no QIO phone number is printed and Hawaii SHIP is not mentioned."
+      "finding": "The document names Island Quality Review Org, which matches the HI QIO in the Core record, but it prints no QIO phone number and provides no Hawaii SHIP contact."
     }
   ],
   "core_checks": [

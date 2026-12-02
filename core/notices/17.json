@@ -60,7 +60,7 @@
     },
     {
       "specialist": "State checker",
-      "finding": "The document names no QIO and provides no SHIP or other state-specific help contact, so the Hawaii QIO (Island Quality Review Org) and Hawaii SHIP cannot be verified from this letter."
+      "finding": "The document contains no QIO name or phone and no SHIP or other state-specific help contact, so no state QIO/SHIP information is present to verify against the Core record for HI (Island Quality Review Org (808) 555-0199; Hawaii SHIP (808) 555-0176)."
     }
   ],
   "core_checks": [

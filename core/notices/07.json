@@ -27,15 +27,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows that no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not state a plan type (Original Medicare or Medicare Advantage) or offer an appeal path, so there is nothing to check against the Core record's Original Medicare enrollment."
+      "finding": "The document does not state a Medicare plan type (Original Medicare vs Medicare Advantage) or offer any appeal path, so it cannot be checked against the Core record's Original Medicare enrollment."
     },
     {
       "specialist": "State checker",
-      "finding": "The document names no QIO and provides no SHIP or other state-specific help contact, so there is no QIO or SHIP information to verify against the beneficiary's HI record."
+      "finding": "The document names no QIO and provides no SHIP or other state-specific contact, so there is no state contact to verify against the Hawaii (HI) core record."
     }
   ],
   "core_checks": [

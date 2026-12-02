@@ -8,7 +8,7 @@
     "document_type": "msn",
     "notice_date": "2026-12-01",
     "notice_date_verbatim": "December 1, 2026",
-    "facility_name": "Medicare",
+    "facility_name": "Aloha Physical Therapy",
     "facility_phone": "(808) 555-0123",
     "patient_name": "Grace Nakamura",
     "last_covered_day": "not in the document",
@@ -29,26 +29,19 @@
     "instant": "2027-04-01T09:59:00.000Z"
   },
   "deadline_rule": "within 120 days of the date on the notice",
-  "panel_corrections": [
-    {
-      "specialist": "Identity specialist",
-      "field": "facility_name",
-      "from": "Aloha Physical Therapy",
-      "to": "Medicare"
-    }
-  ],
+  "panel_corrections": [],
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The only code printed is 97110, the CPT code for therapeutic exercises in physical therapy, which is consistent with the stated reason that the information does not support the need for this many services. No claim number or denial/reason code is printed."
+      "finding": "Code 97110 is the CPT code for therapeutic exercise physical therapy per 15 minutes, matching the physical therapy service listed, and the stated reason that the information does not support the need for this many services is consistent with a medical-necessity denial of that code; no claim number or denial/reason code is printed."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document is an Original Medicare Summary Notice, matching the core record's Original Medicare (Parts A and B) enrollment, and its appeal instruction to send a written request within 120 days to the Medicare contractor is the correct redetermination path for Original Medicare, not a Medicare Advantage plan reconsideration."
+      "finding": "The document is an Original Medicare Summary Notice, matching Grace Nakamura's Core record plan of Original Medicare (Parts A and B), and its appeal instruction to send a written request to the Medicare contractor within 120 days is the correct redetermination path for Original Medicare."
     },
     {
       "specialist": "State checker",
-      "finding": "The document names no QIO and provides no SHIP contact, so there is no state-specific QIO/SHIP information to verify against the HI core record."
+      "finding": "The document names no QIO and gives no SHIP or other state-specific help contact, so there is no state contact to verify against the HI core record (Island Quality Review Org and Hawaii SHIP)."
     }
   ],
   "core_checks": [

@@ -33,15 +33,15 @@
   "panel_findings": [
     {
       "specialist": "Medicare code checker",
-      "finding": "The document shows no codes are printed."
+      "finding": "No codes are printed in the document."
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document does not explicitly name Original Medicare versus Medicare Advantage, but its Notice of Medicare Non-Coverage offering expedited Quality Improvement Organization review is the correct appeal path for the Original Medicare plan in the core record, with no Medicare Advantage plan reconsideration offered."
+      "finding": "The document is consistent with the Core record's Original Medicare enrollment and correctly offers expedited QIO review via Island Quality Review Org for this NOMNC, with no Medicare Advantage plan reconsideration path."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record QIO for HI. No SHIP contact is listed in the document."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for Henry Okafor in HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [

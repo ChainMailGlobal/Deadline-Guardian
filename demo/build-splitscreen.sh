@@ -26,7 +26,7 @@
 #   0:00–0:08  title (from v2)
 #   0:08–0:26  SPLIT A  panel 1 (the fall)      | app: home -> letter lands -> card 01
 #   0:26–0:48  SPLIT B  panel 2 (the chase)     | app: notice 19 card -> panel correction -> Core flag
-#   0:48–1:14  SPLIT C  panel 1 detail (papers) | app: deadline + countdown -> panel confirmed
+#   0:48–1:14  SPLIT C  panel 1 detail (papers) | app: deadline + countdown -> panel confirmed -> Sources (citations)
 #   1:14–1:33  SPLIT D  panel 5 (bedside)       | app: plain words, 4 languages -> calm card
 #   1:33–1:44  SPLIT G  panel 3 (the walker)    | app: the caregiver's calm card
 #   1:44–2:04  SPLIT H  panel 4 (CORRECTED — two hands only,
@@ -35,7 +35,7 @@
 #   2:04–2:19  SPLIT I  panel 5 (bedside)       | app: card 01 next three steps
 #   2:19–2:34  SPLIT J  panel 6 (lanterns)      | app: usage meter (checks / tokens / budget)
 #   2:34–2:47  SPLIT K  panel 7 (everyone)      | app: plain words x4 -> calm card
-#   2:47–2:52  end card (288 live calls, $0.2737)
+#   2:47–2:52  end card (288 live calls, $0.2886)
 #
 # Assets come from demo/prep-splitscreen-assets.py (manga canvases +
 # end card) and demo/capture-app-screens.mjs (app stills), both
@@ -120,9 +120,10 @@ split3 segA.mp4 17.8 534 mangaA.png "1+0.045*on/533" \
 # B: the chase -> notice 19 gets checked by the panel, then against the Core
 split3 segB.mp4 22.2 666 mangaB.png "1+0.045*on/665" \
   app-card19-top.png app-card19-panel.png app-card19-core.png 6.3 14.3
-# C: deadline panic -> code computes the deadline; the panel confirms
-split2 segC.mp4 26 780 mangaC.png "1.06-0.05*on/779" \
-  app-card01-deadline.png app-card01-panel.png 12.3
+# C: deadline panic -> code computes the deadline; the panel confirms;
+# the card's Sources section (code-attached citations) closes the beat
+split3 segC.mp4 26 780 mangaC.png "1.06-0.05*on/779" \
+  app-card01-deadline.png app-card01-panel.png app-card01-sources.png 8.5 17.0
 # D: you are not alone -> plain words in four languages, then the calm card
 split2 segD.mp4 19.03 571 mangaD.png "1+0.045*on/570" \
   app-card01-words.png app-calm01.png 8.8

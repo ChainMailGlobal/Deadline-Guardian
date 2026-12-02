@@ -601,47 +601,62 @@ export class LiveEmberTransport {
     if (typeof this.fetchImpl !== "function") {
       throw new Error("LiveEmberTransport needs a fetch implementation in this runtime.");
     }
-    const res = await this.fetchImpl(`${EMBER_API_BASE_URL}/chat/completions`, {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${this.apiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        model: this.model,
-        messages: [{ role: "user", content: prompt }],
-        temperature: 0,
-        // The extraction contract expects ~400 tokens of JSON. Ember is a
-        // reasoning model and its thinking tokens count against the output
-        // cap. Observed live Dec 1, 2026: at a 1024 cap the reasoning ate
-        // the whole budget on the extraction prompt and the API returned
-        // no content text at all. The cap therefore sits at 8192; cost is
-        // billed on actual usage either way (fractions of a cent).
-        max_tokens: 8192,
-      }),
-    });
-    if (!res.ok) {
-      const detail = await res.text().catch(() => "");
-      throw new Error(
-        `Meta Model API call failed: HTTP ${res.status}${detail ? ` — ${detail.slice(0, 200)}` : ""}`
-      );
+    // Bounded retry on ONE failure shape only: the API answers but the
+    // response carries no content text because reasoning consumed the
+    // whole output cap (finish_reason: length). Observed live Dec 2,
+    // 2026: a single such response during a specialist check killed a
+    // 24-notice live run at notice 20. The retry re-asks the identical
+    // prompt; token usage from every attempt is summed into the result,
+    // so the spend ledger still accounts for every token billed. HTTP
+    // errors are NOT retried — they fail fast and loud.
+    const MAX_ATTEMPTS = 3;
+    let promptTokens = 0;
+    let completionTokens = 0;
+    let cachedTokens = 0;
+    let lastFinishReason = "unknown";
+    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+      const res = await this.fetchImpl(`${EMBER_API_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${this.apiKey}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          model: this.model,
+          messages: [{ role: "user", content: prompt }],
+          temperature: 0,
+          // The extraction contract expects ~400 tokens of JSON. Ember is a
+          // reasoning model and its thinking tokens count against the output
+          // cap. Observed live Dec 1, 2026: at a 1024 cap the reasoning ate
+          // the whole budget on the extraction prompt and the API returned
+          // no content text at all. The cap therefore sits at 8192; cost is
+          // billed on actual usage either way (fractions of a cent).
+          max_tokens: 8192,
+        }),
+      });
+      if (!res.ok) {
+        const detail = await res.text().catch(() => "");
+        throw new Error(
+          `Meta Model API call failed: HTTP ${res.status}${detail ? ` — ${detail.slice(0, 200)}` : ""}`
+        );
+      }
+      const data = await res.json();
+      promptTokens += data?.usage?.prompt_tokens ?? 0;
+      completionTokens += data?.usage?.completion_tokens ?? 0;
+      cachedTokens += data?.usage?.prompt_tokens_details?.cached_tokens ?? 0;
+      const text = data?.choices?.[0]?.message?.content;
+      if (typeof text === "string" && text.length > 0) {
+        return {
+          text,
+          promptTokens,
+          completionTokens,
+          costUsd: emberCostUsd({ promptTokens, completionTokens, cachedTokens }),
+        };
+      }
+      lastFinishReason = data?.choices?.[0]?.finish_reason ?? "unknown";
     }
-    const data = await res.json();
-    const text = data?.choices?.[0]?.message?.content;
-    if (typeof text !== "string") {
-      const finishReason = data?.choices?.[0]?.finish_reason ?? "unknown";
-      throw new Error(
-        `Meta Model API response had no choices[0].message.content text (finish_reason: ${finishReason}).`
-      );
-    }
-    const promptTokens = data?.usage?.prompt_tokens ?? 0;
-    const completionTokens = data?.usage?.completion_tokens ?? 0;
-    const cachedTokens = data?.usage?.prompt_tokens_details?.cached_tokens ?? 0;
-    return {
-      text,
-      promptTokens,
-      completionTokens,
-      costUsd: emberCostUsd({ promptTokens, completionTokens, cachedTokens }),
-    };
+    throw new Error(
+      `Meta Model API response had no choices[0].message.content text after ${MAX_ATTEMPTS} attempts (finish_reason: ${lastFinishReason}).`
+    );
   }
 }

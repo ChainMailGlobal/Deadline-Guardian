@@ -37,11 +37,11 @@
     },
     {
       "specialist": "Medicare plan checker",
-      "finding": "The document offers expedited QIO review through Island Quality Review Org, which is the correct appeal path for Original Medicare and matches the core record's Original Medicare enrollment, with no Medicare Advantage reconsideration path offered."
+      "finding": "The document offers expedited QIO review through Island Quality Review Org (808) 555-0199, which matches the Core record's Original Medicare plan and is the correct appeal path for an Important Message discharge, with no Medicare Advantage plan reconsideration path stated."
     },
     {
       "specialist": "State checker",
-      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the HI core record. No SHIP contact is listed in the document."
+      "finding": "The document's QIO, Island Quality Review Org (808) 555-0199, matches the Core record for Joseph Almeida's state HI. No SHIP contact is listed in the document."
     }
   ],
   "core_checks": [
