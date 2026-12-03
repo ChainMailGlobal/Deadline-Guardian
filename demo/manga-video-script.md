@@ -174,6 +174,41 @@ changes, both DK's direction or DK's catch:
   grabs at every beat boundary: both halves present and legible
   throughout the split sections.
 
+## FINAL CUT — DK's own voice (Dec 2, 2026, evening; the submission cut)
+
+- File: `demo/deadline-guardian-final.mp4` — 1920×1080, **176.59s**
+  (under the 3:00 hackathon cap). Build: `demo/build-final.sh`
+  (same assets and split layout as `build-splitscreen.sh`, segments
+  re-timed per beat; audio from `demo/narration-dk.wav` only).
+- Voice: DK's own recording — one continuous take of the canonical
+  script, sent as a voice note. The earlier voice-call read's two
+  defects (the "27 cents" at [2:19] and the [1:44] stumble) are NOT
+  in this take: he reads "twenty-four notices, two hundred
+  eighty-eight calls, twenty-nine cents," matching the end card.
+- Fit method: the raw take ran 199.40s. No tempo change anywhere
+  (1.00× on every beat). Every detected silence was scaled ×0.30
+  (clamped 0.08–0.50s, short breaths kept), head/tail trimmed,
+  giving a 175.53s edited voice track (`demo/narration-dk.wav`).
+  The PICTURE was re-timed to his natural pace: each split segment
+  was stretched to its beat's spoken length, and app-still crossfade
+  offsets scaled by the same per-segment ratio. Beat grid of the
+  final cut: 0:00 title · 0:05 Rule 1 · 0:25 the facility ·
+  0:45 the app · 1:11 the cards · 1:33 Rule 3 · 1:47 Rule 4 ·
+  2:06 Rule 5 · 2:23 Rule 6 · 2:37 Rule 7 · 2:49 closing line over
+  the end card (which then holds ~1s in silence).
+- Verified on the shipped file itself: full decode clean; a
+  faster-whisper transcription of the final mp4 confirms all beats
+  in order, "24 notices, 288 calls, 29 cents" at [148.4–153.3],
+  and zero hits for t-shirt / sweat / second read / 72 calls /
+  seventy-two / ten cents / for mom / 27 cents / 29 notices.
+  Frame grabs: 68s — the app card's Sources section legible on the
+  right half; 100s — split still running past 1:33 (panel 3 |
+  calm card); 115s — corrected panel 4, exactly two hands;
+  173s — end card (288 live calls · $0.2886).
+- The placeholder cut (`deadline-guardian-splitscreen.mp4`,
+  synthesized Helio narration) is untouched and remains the
+  fallback.
+
 ## Narration — corrected (DK's direction, Wed Dec 2, 2026)
 
 The canonical script is `demo/voiceover-script-final.md` (it

@@ -117,3 +117,21 @@ that can help. You are not alone."
 **[2:47 — Close (end card; DK's line when he records)]**
 "Deadline Guardian. Built entirely with Muse Ember. The caregiver
 guide you never knew you needed — until you need it."
+
+**Recorded take — Dec 2, 2026, voice call (for the Ember
+submission).** DK read the full narration himself on the call, from
+the Google Doc. Two things to reconcile before his voice is fitted
+to the cut:
+
+- **[2:19] as read: "27 cents."** He read twenty-seven; the final
+  live run cost $0.2886, and the Doc and the end card say
+  twenty-nine. That one beat needs a re-read (or the swap step
+  flags it) before the cut ships — the number as spoken must match
+  the end card.
+- **[1:44] stumble:** "the plan's name, and the coverage date, the
+  first missed the first read missed" — the canonical line is clean
+  ("the coverage date the first read missed"); use the clean line or
+  his take as-is, DK's call.
+
+Rule 7 as read matched the script exactly, including the Ask
+Caregiver line.
